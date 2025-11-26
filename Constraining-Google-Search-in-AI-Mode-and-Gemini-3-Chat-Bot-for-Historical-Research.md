@@ -6,7 +6,7 @@ This is work in progress, and I am now checking the various search techniques we
 
 ------------------
 
-# A Methodology for Constraining Google Search in AI Mode and Gemini 3 Chat Bot to increase their utility for historical research
+# Constraining Google Search in AI Mode and Gemini 3 Chat Bot to increase their utility for historical research
 
 **Authors:** Colin Greenstreet & Gemini 3
 **Date:** November 26, 2025
