@@ -113,18 +113,24 @@ To ensure continuity between sessions, the historian maintains a `Historian_Meth
 4.  **Crystallized Rule:** (e.g., *"CONSTRAINT: Recognize 'last' as a unit of tonnage in Dutch contexts."*)
 
 ## Appendix A: Chronological Prompt Log (Session Record)
-1. "I want to explore how I as a research historian..."
-2. "Can we not write a search 'system' and 'persona' instruction..."
-3. "Can Google search in AI mode be instructed/authorised to search ALL pages in a complex public semantic media wiki..."
-4. "Is it possible to introduce as a source for Google search in ai mode a folder on my Google Drive..."
-5. "Let's develop the semantic mediawiki search strategy..."
-6. "Could I copy and paste a series of say 50 conversation with Gemini..."
+1.## Appendix A: Chronological Prompt Log (Verbatim Session Record)
+
+1. "I want to explore how I as a research historian might develop a work process to engage with Google AI Mode so that I can establish a set of preferences that both direct and constrain Google AI mode when it performs searches."
+2. "Can we not write a search \"system\" and \" persona\" instruction which we inject at the beginning of each AI mode search? eg. SYSTEM: in your search use a. The following type sources b. The following approach to knowledge graphs PERSONA: Adopt the following persona QUERY: Constrained by the above here is my query?"
+3. "A further question. Can Google search in AI mode be instructed/authorised to search ALL pages in a complex public semantic media wiki like marinelives.org? Does Google Search already have a knowledge graph of that SMW?"
+4. "Is it possible to introduce as a source for Google search in ai mode a folder on my Google Drive if I make that folder a public folder? Secondly, can I also direct search to look at a specific public github repository?"
+5. "I already have a Paperships NotebookLM. Let's develop the semantic mediawiki search strategy. It has over 10000 text pages and over 10000 image pages. Is there any advantage to injecting a map of the index into my Google Search in AI mode query?"
+6. "Could I cooy and paste a series of say 50 conversation with Gemini about methodological questions concerning Google AI mode and other history tech questions including the Thinking process not just the answer inti an Excel sheet. Then append the Excel sheet as filecto a future enquiry to Gemini about history tech and working processes? In addition can I append a NotebookLM as a resource to a Gemini enquiry, rather than just using Gemini within NotebookLM?"
 7. "Draft the Excel sheet"
 8. "Yes lets try a Thinking Process"
-9. "Please take this entire conversation and structure a document..."
-10. "You mention RAG at one point... develop the analysis injection methodology"
-11. "Develop a named entity rule. Then rewrite the document..."
-12. "Please turn the document into a markdown version... include a new Appendix C..."
+9. "Please take this entire conversation and structure a document which captures our co-thinking on these various topics. Include in an appendix all the prompts/queries I have given you ordered firstly chronologically and secondly by theme. Show me your proposed document structure first for my approval"
+10. "Generate the document. Avoid clicheed metaphor. Mention Gemini 3 and Colin Greenstreet as coauthors. Version and date"
+11. "You mention RAG at oine point in your document. I presume you are referring to NotebookLM? NotebookLM has a function to search for potential sources on the web to add. Can we use any of our injection and constraining techniques?"
+12. "1. Can a search injection specifying domains also specify all content from Google Scholar or a GooglenBook metadata, abstracts or full content? 2. Yes develop the analysis injection methodology"
+13. "Develop a named entity rule. Then rewrite the docment incorporatung new ideas and thinking and prompts. Include a new section on the conceptual organisation of Google graphs and products and implications for search"
+14. "Please turn the document into a markdown version so I can paste in in my wiki. In this new marked down document please extract all your \"Chain of Thought\" thinking steps in response to each of my prompts and put them verbatim into a n Appendix C, making clear which thinking COT steps were associated with which prompt"
+15. "But I don't see markdown. I need it in the format of markdown code shoing heders, bullets etc, not the final rendered output"
+
 
 ## Appendix B: Thematic Prompt Log
 *See Appendix A for chronological source; themes are embedded in Sections 2–4.*
