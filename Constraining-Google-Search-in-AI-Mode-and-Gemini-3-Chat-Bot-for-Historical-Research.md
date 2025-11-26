@@ -11,7 +11,20 @@ This is work in progress, and I am now checking the various search techniques we
 **Authors:** Colin Greenstreet & Gemini 3
 **Date:** November 26, 2025
 **Version:** 2.1
+---------------------------
+##Table of Contents
 
+### Executive Summary
+### Section 1: The Conceptual Topography of Google
+### Section 2: The Core Philosophy
+### Section 3: The "Injection" Framework (Search Protocols)
+### Section 4: The Analysis Framework (NotebookLM Protocols)
+### Section 5: The Methodology Log (The "Excel" Memory)
+### Appendix A: Chronological Prompt Log (Session Record)
+### Appendix B: Thematic Prompt Log
+### Appendix C: Chain of Thought (CoT) Log
+
+---------------------------
 ## Executive Summary
 
 This document defines the protocols for a "Historian-in-the-Loop" AI workflow. It addresses the methodological challenges of using Google’s generative tools for 17th-century maritime history. By replacing passive prompting with active "conditioning," we establish a rigorous framework that forces the AI to respect archival provenance, distinguishing verifiable fact from historiographical noise.
