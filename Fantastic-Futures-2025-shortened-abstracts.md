@@ -1,3 +1,7 @@
+`The papers and posters listed below are a selection from the abstracts submitted for the Fantastic Futures Conference to be held at the British Library, Wednesday to Friday, December 3rd to 5th 2025. The selection has been made by Colin Greenstreet, who instructed ChatGPT5.1 to sumamrize the abstracts according to a format he predefined. The selection reflects his personal historical research interests as a user of archives and libraries.The papers and posters are organised by type and listed by day and time of session.`
+
+The full abstracts can be found at the Conference website [here](https://www.conftool.org/fantastic-futures-2025/sessions.php). 
+
 ## LONG PAPERS
 
 **THURSDAY, DECEMBER 4TH 2025**
@@ -82,6 +86,23 @@ This short paper describes how the Oxford English Dictionary (OED) is developing
 The paper traces the full lifecycle of this project, from problem identification to the launch of a public pilot in January 2025. It first explains how candidate use cases were generated and evaluated for feasibility, user impact, and alignment with OED goals, and how surveys, interviews, and external research on user attitudes to AI helped shape the assistant’s role. Given strong requirements that the system must not hallucinate, must avoid bias, and must show how it arrives at answers, the team adopted a Retrieval Augmented Generation (RAG) approach, grounding all responses in OED.com content. The prototyping phase involved specifying requirements, building a test framework, benchmarking different large language models, and selecting one that met performance and transparency needs.
 
 The final part of the paper focuses on launching and evaluating the pilot: UX decisions for a potentially sceptical audience, constraints on how the AI is presented, and KPI-based measures of success (including impact on Advanced Search usage and user satisfaction). The paper closes by outlining how the OED might extend and refine the assistant over time, using pilot findings to guide future improvements while maintaining the dictionary’s core commitment to reliability and scholarly rigour.
+
+**FRIDAY, DECEMBER 5TH 2025**
+
+**CultureQuest: Deploying AI-powered Characters in Museum Spaces to Reimagine Visitor Engagement**
+_Authors: Richard Cole, Chris Bevan, Frances Pickworth (University of Bristol) & Ben Ackland, Thomas Keane (Meaning Machine)_
+
+Session details
+
+Track: SP03 – Short papers
+
+Time: Friday, 05/Dec/2025, 10:00am–11:00am
+
+Session Chair: Neil Fitzgerald
+
+This short paper presents CultureQuest, a collaborative pilot that uses generative AI–powered characters to turn museum visits into personalised, interactive quests. Developed by the University of Bristol and Meaning Machine with Bristol Museums, the project reimagines visitor engagement in the Egyptian Gallery at Bristol Museum and Art Gallery. Visitors assume the role of ly-en-Amen-nay-es-nebet-ta, an ancient Egyptian woman entering the afterlife, inspired by an empty coffin on display. Using their smartphones, they converse with four AI-driven gods—Osiris, Anubis, Maat and Ra—who set tasks that require close interaction with objects and ideas across the gallery. Each non-player character is built on Meaning Machine’s Game Conscious™ NPC engine, with knowledge and personality grounded in collection-specific data and co-designed with curators. Because the NPCs are powered by large language models and are context-aware (understanding both collection data and their place in the gallery), conversations are dynamically generated rather than pre-scripted, allowing each visitor’s quest to adapt to their interests and pace.
+
+The paper situates CultureQuest within the Fantastic Futures 2025 theme “AI Everywhere, All at Once,” reflecting on both its promises and pitfalls for public heritage environments. Key design principles include: co-design and interdisciplinarity (combining historical simulation and games research, commercial AI character tech, and GLAM expertise); ethical responsibility (bounding characters’ roles, minimising hallucinations, ensuring factual and cultural sensitivity, and using meta-dialogue to explain limits); accessibility and inclusivity (intuitive chat-style UX, text-to-voice/voice-to-voice options, and co-designed onboarding); and scalability and sustainability (a bring-your-own-device model with no specialist hardware). Over a four-month sprint (April–July 2025), the team built a working quest system, iteratively refined the narrative through playtesting, and ran an initial study with 40 participants to assess how AI characters and quest structures influenced behaviour and experience in the space. Early findings suggest character-driven storytelling and personalised quests can significantly enhance engagement, especially for groups. The talk uses these results and the challenges encountered to open a wider discussion: what it takes to make AI characters feel authentically “at home” in museums, how to balance control with openness and authenticity with artistic license, and how visitor-facing AI might reshape not only how museums are experienced, but what museums themselves may become.
 
 ## POSTER SESSIONS
 
